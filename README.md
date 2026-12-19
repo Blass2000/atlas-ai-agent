@@ -6,6 +6,7 @@
 
 > From project data to actionable intelligence.
 
+By Waynewright S. Hope you enjoy this journey - - making this public 
 ATLAS is an independent engineering initiative exploring how agentic AI can improve project delivery intelligence, risk assessment, dependency management and executive decision support.
 
 **Development status:** Foundation phase. This repository currently contains documentation; the runtime and analytical capabilities below are planned, not yet implemented.
