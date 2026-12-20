@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Project Aurora",
+    "delay_days": 5,
+    "blockers": 2,
+    "coverage": 85,
+    "utilization": 90
+  },
+  {
+    "name": "Project Horizon",
+    "delay_days": 12,
+    "blockers": 4,
+    "coverage": 70,
+    "utilization": 95
+  },
+  {
+    "name": "Project Meridian",
+    "delay_days": 0,
+    "blockers": 0,
+    "coverage": 96,
+    "utilization": 75
+  }
+]
