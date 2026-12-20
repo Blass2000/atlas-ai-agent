@@ -1,6 +1,6 @@
 # ATLAS | Agentic Project & Portfolio Intelligence
 
-![Status](https://img.shields.io/badge/status-foundation-orange)
+![Status](https://img.shields.io/badge/status-risk_prototype-blue)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
 ![Architecture](https://img.shields.io/badge/architecture-agentic-teal)
 
@@ -9,7 +9,7 @@
 By Waynewright S. Hope you enjoy this journey - - making this public 
 ATLAS is an independent engineering initiative exploring how agentic AI can improve project delivery intelligence, risk assessment, dependency management and executive decision support.
 
-**Development status:** Foundation phase. This repository currently contains documentation; the runtime and analytical capabilities below are planned, not yet implemented.
+**Development status:** Risk intelligence prototype published. Deterministic scoring and portfolio ranking are implemented; agent orchestration and other capabilities remain planned.
 
 ## The problem
 
@@ -19,7 +19,7 @@ Traditional project dashboards report what happened. ATLAS aims to investigate c
 
 | Capability | Purpose | Status |
 | --- | --- | --- |
-| Risk intelligence | Assess delivery risk and contributing factors | Planned |
+| Risk intelligence | Assess delivery risk and contributing factors | Prototype published |
 | Dependency analysis | Identify blockers and cascading impacts | Planned |
 | Milestone intelligence | Evaluate schedule variance and delivery health | Planned |
 | Capacity analysis | Identify resource constraints | Planned |
@@ -102,7 +102,14 @@ atlas-ai-agent/
 
 ## Getting started
 
-The executable package is not available yet. Installation and usage instructions will be added when the first runnable implementation is published.
+Python 3.11+; no external dependencies for the prototype.
+
+```python
+from atlas import Project, assess
+print(assess(Project('Aurora', 5, 2, 85, 90)))
+```
+
+Run `python -m unittest -v` from the repository root. See the [functional specification](docs/functional-specification.md) for scoring assumptions and limitations.
 
 ## Project independence
 
@@ -113,6 +120,7 @@ ATLAS is a personal engineering project. It will use independently developed cod
 | Date | Milestone |
 | --- | --- |
 | 2026-12-19 | Repository established and initial engineering vision documented |
+| 2026-12-20 | Risk engine, portfolio ranking, synthetic fixtures and six unit tests published |
 
 ---
 
